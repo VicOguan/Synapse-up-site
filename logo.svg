@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 18 72 72" role="img">
   <title>Synapse Up logo</title>
-  <rect width="512" height="512" rx="115" fill="#1D9E75"/>
-  <circle cx="122" cy="243" r="83" fill="#FFFFFF"/>
-  <circle cx="390" cy="243" r="83" fill="#FFFFFF"/>
-  <polygon points="256,179 288,237 262,237 282,307 224,243 250,243" fill="#FAC775"/>
-  <path d="M198 416 L256 365 L314 416" stroke="#FFFFFF" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs><clipPath id="sc"><rect x="18" y="18" width="72" height="72" rx="16"/></clipPath></defs><g clip-path="url(#sc)"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#127556"/><stop offset="1" stop-color="#22AC80"/></linearGradient><radialGradient id="ss" cx="50%" cy="78%" r="45%"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".75"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient></defs>
+      <rect width="108" height="108" fill="url(#sg)"/><rect width="108" height="108" fill="url(#ss)"/>
+      <g stroke="#FFE9A8" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M26 44 L19 39"/><path d="M82 44 L89 39"/><path d="M30 31 L25 24"/><path d="M78 31 L83 24"/></g><defs><radialGradient id="sb" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#FFE2A3"/><stop offset=".6" stop-color="#FAC775"/><stop offset="1" stop-color="#EFA947"/></radialGradient></defs>
+      <g transform="translate(0 0)">
+        <g transform="translate(54 81) scale(.74) translate(-60 -70)">
+          <path d="M63 2 L49 26 L59 26 L53 42 L73 17 L62 17 L68 2 Z" fill="#FFF0B8" stroke="#E39B3B" stroke-width="3.5" stroke-linejoin="round"/>
+          <circle cx="60" cy="70" r="37" fill="url(#sb)" stroke="#E39B3B" stroke-width="3.5"/>
+          <path d="M33 60 Q37 46 51 42" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" opacity=".6"/>
+          <ellipse cx="46" cy="64" rx="9" ry="11" fill="#fff"/><ellipse cx="74" cy="64" rx="9" ry="11" fill="#fff"/>
+          <circle cx="47" cy="60.5" r="5.6" fill="#24303A"/><circle cx="75" cy="60.5" r="5.6" fill="#24303A"/>
+          <circle cx="49" cy="58" r="1.9" fill="#fff"/><circle cx="77" cy="58" r="1.9" fill="#fff"/>
+          <path d="M36 50 Q42 45 52 48" stroke="#9A5E12" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <path d="M84 50 Q78 45 68 48" stroke="#9A5E12" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </g>
+      </g></g>
 </svg>
