@@ -37,7 +37,7 @@
   <div class="in">
     <div class="brand"><img src="logo.svg" alt="">Synapse Up</div>
     <h1>Privacy Policy</h1>
-    <p>Effective November 17, 2026 · Updated December 22, 2026</p>
+    <p>Effective November 17, 2026 · Updated December 24, 2026</p>
   </div>
 </header>
 <main>
@@ -46,7 +46,8 @@
   <h2>The short version</h2>
   <ul>
     <li>Synapse Up works without an account. Everything you do in the app (your name, notes, flashcards, scores, streaks, Brain Island, Brain Tree and settings) is saved <strong>only on your phone</strong>.</li>
-    <li>We don't run ads, we don't use analytics or tracking tools, and we never sell or share your data.</li>
+    <li>We don't run ads, we don't use analytics or tracking tools, and we never sell your data.</li>
+    <li>Two optional features use AI, and neither runs until you say yes. <strong>AI reading</strong> sends the photos of notes you snap to an AI service to be read. <strong>AI study sets</strong> send the notes you choose to it, to make quiz cards and word games from them.</li>
     <li>On Android, the optional <strong>app guard</strong> uses the Accessibility service to see <strong>only the name of the app you open</strong>, so it can show the brain gate. It never reads your screen, typing or messages, and that app name never leaves your phone.</li>
     <li>Deleting the app deletes all of your data.</li>
   </ul>
@@ -62,8 +63,9 @@
   <p>The app saves the following in your phone's private app storage. We can't see it, and it isn't sent to us or anyone else:</p>
   <ul>
     <li>The first name or nickname you type, your level (high school, college or adult) and the fields you pick.</li>
-    <li>Notes you paste or scan and the flashcards made from them, plus how well you know each card.</li>
+    <li>Notes you paste or scan and the flashcards made from them, plus how well you know each card. The only notes that leave your phone are the ones you choose to use with AI (see AI reading and AI study sets below).</li>
     <li>Your daily activity: rounds, gates passed, focus minutes, streaks, sparks, Brain Island flowers and Brain Tree progress.</li>
+    <li>What Sparky learned, to pick rounds that suit you: how you do in each field and brain game, which ones you choose or skip, questions to ask again, and the times of day the brain gate comes up (only the time, never which app). In Kids mode it keeps only how easy or hard the games are for the child. You can see it, turn it off or erase it in Stats › What Sparky learned (in Kids mode, a parent can turn it off in the Parent tab).</li>
     <li>Which apps you guard, how long each one unlocks for, your blocker schedules and settings such as sound.</li>
     <li>If you turn on Bible reading: which Bible and reading plan you chose, how far you've read, and verses you save. The Bibles are inside the app, so reading never goes online.</li>
       </ul>
@@ -89,7 +91,30 @@
 
 <section>
   <h2>The camera (Snap your notes)</h2>
-  <p>On Android, <strong>Add notes › Snap your notes</strong> opens a camera inside the app so you can photograph a page of notes. The camera is on only while that screen is open, and only after you allow it. The text on the page is read on your phone by a text reader built into the app. The photo is never uploaded or shared, and it is deleted as soon as the text has been read. Only the text is kept, in your notes, on your phone.</p>
+  <p>On Android, <strong>Add notes › Snap your notes</strong> opens a camera inside the app so you can photograph a page of notes. The camera is on only while that screen is open, and only after you allow it. Unless you turn on AI reading, the text on the page is read on your phone by a text reader built into the app, and the photo is never uploaded or shared. Either way, the app deletes its photo once the page has been read. Only the text is kept, in your notes, on your phone.</p>
+  <h3>AI reading (optional)</h3>
+  <p>Where it is available, the camera asks if you want your notes read with AI, which usually does better with handwriting. Nothing is sent unless you tap <strong>Use AI reading</strong>. While it is on:</p>
+  <ul>
+    <li>Each page you snap is sent, over an encrypted connection, through our server (hosted by Supabase) to <strong>Claude</strong>, an AI made by Anthropic, which sends back the text. The app's language is sent too. Your name, handle and email are not.</li>
+    <li>We don't save the photo or the text on our server. Anthropic normally deletes them within 30 days, and may keep them longer if the law or its safety rules require it.</li>
+    <li>Our server gives your phone a random guest ID, if it doesn't have one, and counts how many pages it read each day, to keep to a daily limit. Old counts are cleared after about a week.</li>
+    <li>Please don't snap private information. AI can also make mistakes, so check your cards. Use <strong>Report a problem with AI reading</strong> under your cards to tell us about one.</li>
+  </ul>
+  <p>Turn it off at any time with the ✨ button in the camera. It is not offered in Kids mode. To have your guest ID deleted, delete your online account in the app or email us.</p>
+</section>
+
+<section>
+  <h2>AI study sets (optional)</h2>
+  <p>Where it is available, <strong>Add notes › Make it with AI</strong> writes quiz cards and word games from the notes in the box. The first time, the app asks and says where your notes go. After that, notes are sent only when you tap the ✨ button:</p>
+  <ul>
+    <li>The text in the box (the first 8,000 characters) is sent, over an encrypted connection, through our server (hosted by Supabase) to <strong>Claude</strong>, an AI made by Anthropic, which sends back the cards and games. The app's language is sent too. Your name, handle and email are not.</li>
+    <li>We don't save your notes or the finished set on our server. Anthropic normally deletes them within 30 days, and may keep them longer if the law or its safety rules require it.</li>
+    <li>Our server gives your phone a random guest ID, if it doesn't have one, and counts how many sets it made each day, to keep to a daily limit. Old counts are cleared after about a week.</li>
+    <li>You check the cards before you save them. From then on they stay on your phone like any other flashcards, and how you do on them is never sent.</li>
+    <li>AI can make mistakes. If you tap <strong>Report</strong> on a card or game that AI made, our server keeps its words, the reason you picked, the app's language, the date and your guest ID (or online account), so we can look into it. Reports are deleted after 180 days, or sooner if you delete your online account.</li>
+    <li>Please take private information out of your notes first.</li>
+  </ul>
+  <p>AI study sets are not offered in Kids mode.</p>
 </section>
 
 <section>
@@ -121,7 +146,7 @@
 
 <section>
   <h2>Friends' trees (online)</h2>
-  <p>Online features are optional. Nothing is sent to a server until you choose to go online by picking a handle, in My Brain Tree › Friends' trees or under 👤 on the Room. Your notes, learning progress and blocked apps never leave your phone, and your real name doesn't either unless you save your account to Google (see below).</p>
+  <p>Online features are optional. They send nothing to a server until you choose to go online by picking a handle, in My Brain Tree › Friends' trees or under 👤 on the Room. Going online never sends your notes, learning progress or blocked apps, and it doesn't send your real name either unless you save your account to Google (see below).</p>
   <p>If you go online, our server keeps:</p>
   <div class="wrap"><table>
     <tr><th>What</th><th>Why</th></tr>
@@ -139,11 +164,12 @@
 <section>
   <h2>Children</h2>
   <p>Synapse Up is made for high school students, college students and adults. It is not directed at children under 13. Kids mode is a parental control that a parent sets up on their child's phone, and everything it keeps stays on that phone. We don't knowingly collect personal information from children under 13. The app works without an account. If you choose to go online, we only receive the handle and game data listed above, plus your Gmail address and Google name only if you choose to save your account to Google. We never receive your contacts.</p>
+  <p>AI reading and AI study sets are off in Kids mode and are not for anyone under 13. At the High school level, people confirm that they are 13 or older and, if they are under 18, that a parent or guardian said yes. The app always says when it uses an AI, and the AI is told to work with study notes only and to turn down anything else. We follow the child safety and privacy laws that apply to us, such as COPPA in the United States. A parent or guardian can email us to ask what we hold about their child or to have it deleted.</p>
 </section>
 
 <section>
   <h2>Security</h2>
-  <p>Your data is kept in your phone's private storage for this app, which other apps can't read. If you go online, data travels over an encrypted connection (HTTPS) to our database provider, and each player can only reach their own account's private data.</p>
+  <p>Your data is kept in your phone's private storage for this app, which other apps can't read. If you go online or use an AI feature, data travels over an encrypted connection (HTTPS) to our database provider, and each player can only reach their own account's private data.</p>
 </section>
 
 <section>
@@ -151,6 +177,7 @@
   <ul>
     <li>Use the app without giving your real name: any nickname works, or leave it blank.</li>
     <li>Turn the Android app guard on or off at any time.</li>
+    <li>Use the app without AI: flashcards, games and the gate all work without it.</li>
     <li>Erase everything with <strong>Reset all data on this phone</strong>, or by deleting the app.</li>
     <li>Wherever you live, you can email us with any privacy question or request. We'll answer within 30 days.</li>
   </ul>
